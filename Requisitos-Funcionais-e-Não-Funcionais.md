@@ -75,3 +75,39 @@
 **RNF008:** O sistema deve possuir disponibilidade contínua (acessível a qualquer momento).
 
 **RNF009:** O sistema deve permitir fácil manutenção e evolução.
+
+***
+
+# Regras de Negócio
+
+**RN001:** O sistema deve permitir apenas um cadastro por e-mail, não sendo permitido e-mails duplicados.
+
+**RN002:** O usuário deve estar autenticado para acessar funcionalidades como biblioteca pessoal, avaliações e reviews.
+
+**RN003:** O usuário só pode adicionar jogos à sua biblioteca pessoal se estiver autenticado.
+
+**RN004:** Cada jogo adicionado à biblioteca deve possuir obrigatoriamente um status (quero jogar, jogando, finalizado ou abandonado).
+
+**RN005:** Um mesmo jogo não pode possuir mais de um status simultaneamente na biblioteca de um usuário.
+
+**RN006:** O usuário pode alterar o status de um jogo a qualquer momento.
+
+**RN007:** O usuário só pode avaliar (atribuir nota) jogos que estejam presentes em sua biblioteca.
+
+**RN008:** Cada usuário pode atribuir apenas uma nota por jogo, podendo editá-la posteriormente.
+
+**RN009:** A nota atribuída a um jogo deve respeitar um intervalo pré-definido (por exemplo, de 0 a 10).
+
+**RN010:** O usuário só pode escrever uma review para jogos que estejam em sua biblioteca.
+
+**RN011:** Cada usuário pode escrever apenas uma review por jogo, podendo editá-la ou excluí-la posteriormente.
+
+**RN012:** O tempo de gameplay informado deve ser um valor numérico positivo.
+
+**RN013:** A nota média de um jogo deve ser calculada com base nas avaliações de todos os usuários.
+
+**RN014:** O sistema só deve exibir jogos no catálogo que estejam previamente cadastrados no banco de dados.
+
+**RN015:** Ao remover um jogo da biblioteca, todas as informações associadas a ele (status, avaliação, review e tempo de gameplay) devem ser desassociadas do usuário.
+
+**RN016:** O sistema deve garantir que apenas o próprio usuário possa editar ou excluir suas informações (perfil, avaliações, reviews e biblioteca).

@@ -1,4 +1,4 @@
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 **RF001:** O sistema deve permitir que o usuário se cadastre na plataforma.
 
@@ -56,7 +56,7 @@
 
 ---
 
-## Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 **RNF001:** O sistema deve ser uma aplicação web acessível.
 

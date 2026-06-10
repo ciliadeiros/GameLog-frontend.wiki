@@ -6,7 +6,7 @@
 | MÊS | ATIVIDADE| DATA | STATUS|
 | :--- | :--- | ---: |---: |
 | Março | Elaborar os protótipos de tela | 01/03 ~ 31/03 |🟡|
-| Abril | Escrever a versão inicial do Documento do Projeto. |01/04 ~ 08/04|🟢|
+| Abril | Escrever a versão inicial do Documento do Projeto. | 01/04 ~ 08/04 |🟢|
 | Abril | Estudar as tecnologias que serão utilizadas. | 09/04 ~ 30/04 |🟡|
-| Maio |xxx|xxx|
-| Junho |xxx|08/06 ~ 12/06|
+| Maio | Autenticação de Usuários com JWT (RF001 E RF0002) | 01/05 ~ 31/05 |🟢|
+| Junho | Catálogo de Jogos com API RAWG (RF003 e RF004) | 08/06 ~ 30/06 |🟡|

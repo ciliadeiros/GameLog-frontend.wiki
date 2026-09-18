@@ -12,9 +12,9 @@
 | Junho | Catálogo de Jogos com API RAWG (RF003 e RF004) | 08/06 ~ 30/06 |🟢|
 | Julho | Biblioteca do Usuário: adicionar/remover jogos (RF005, RF006 e RF007) | 01/07 ~ 20/07 |🟢|
 | Julho | Sistema de status/progresso dos jogos (RF008) | 21/07 ~ 31/07 |🟢|
-| Agosto | Sistema de avaliações, reviews e tempo de gameplay (RF010, RF011 e RF012) | 01/08 ~ 20/08 |🟡|
+| Agosto | Sistema de avaliações, reviews e tempo de gameplay (RF010, RF011 e RF012) | 01/08 ~ 20/08 |🟢|
 | Agosto | Reviews públicas nos detalhes dos jogos (RF013) | 21/08 ~ 31/08 |🔴|
-| Setembro | Filtros e organização da biblioteca (RF009) | 01/09 ~ 20/09 |🔴|
+| Setembro | Filtros e organização da biblioteca (RF009) | 01/09 ~ 20/09 |🟡|
 | Setembro | Navegação entre páginas e layout geral (RF014) | 21/09 ~ 30/09 |🟡|
 | Outubro | Perfil do usuário, edição de dados e logout (RF015 e RF016) | 01/10 ~ 20/10 |🔴|
 | Outubro | Integração Front-end + Back-end e ajustes de responsividade | 21/10 ~ 31/10 |🟡|
